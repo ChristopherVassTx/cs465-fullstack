@@ -6,7 +6,7 @@ var logger = require('morgan');
 
 var indexRouter = require('./app_server/routes/index');
 var travelRouter = require('./app_server/routes/travel');
-
+require('./app_server/models/db');
 var app = express();
 
 // view engine setup
