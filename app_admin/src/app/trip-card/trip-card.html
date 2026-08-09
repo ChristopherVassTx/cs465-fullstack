@@ -7,5 +7,6 @@
             {{ trip.length }} only {{ trip.perPerson | currency:'USD' }} per person
         </p>
         <p class="card-text" [innerHTML]="trip.description"></p>
+        <button class="btn btn-primary" (click)="editTrip(trip)">Edit</button>
     </div>
 </div>
