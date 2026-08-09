@@ -14,4 +14,8 @@ export class TripDataService {
   getTrips(): Observable<Trip[]> {
     return this.http.get<Trip[]>(this.apiBaseUrl);
   }
+
+  addTrip(formData: Trip): Observable<Trip> {
+    return this.http.post<Trip>(this.apiBaseUrl, formData);
+  }
 }
